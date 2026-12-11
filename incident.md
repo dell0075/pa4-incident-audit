@@ -28,3 +28,8 @@ Cause: Its seems this is caue to where we assume that ports is the same as arg w
 Fix: The fix is just to put the dash infront of the "8811:8811" inside the compose.yaml file to make in valid. <br>
 Prevent: For future implementation we should keep in mind that ports and arg are not interchangeable. <br>
  
+## Fault 6: No Check Before Test
+Symptom: I notice that the CI file was also missing a line from the lecture slide that I have seen constantly. It was not checking before testing. <br>
+Cause: This can happen when we would assume as we are already in a workspace directory, the CI file will directly path to said directory with any additional input. <br>
+Fix: To fix this we just need to add the line "uses: actions/checkout@v5" for it to not test an empty place. <br>
+Prevent: To prevent this the best method would be to create a template that standardize this practice of checking before executing. <br>
