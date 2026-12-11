@@ -16,8 +16,15 @@ Cause: This happens because we have not first declared the variable for the LABE
 Fix: Quick fix is to put the ARG above the LABEL inside the Dockerfile. <br>
 Prevent: This can be prevented in the future by echoing the variable inside the LABEL to see if a value has been given before hand. <br>
 
-## Fault 4 : Jenkins Never returning False
+## Fault 4: Jenkins Never returning False
 Symptom: I notice that the line in stage('Test') in the Jenkinsfile there was the || true <br>
 Cause: This happens because we want to always return true, but this is an error in where we will get a false positive everytime <br>
 Fix: The fix for this is just to remove the "|| true" from the Jenkinsfile <br>
 Prevent: This can be prevented by doing a dual test of trying to get a positive and negative response<br> 
+
+## Fault 5: Invalid Docker Compose's Ports List
+Symptom: I notice that the compose file didn't have the same format as the lecture slides to where it was missing the dash. <br>
+Cause: Its seems this is caue to where we assume that ports is the same as arg where it only a value inside a variable. <br>
+Fix: The fix is just to put the dash infront of the "8811:8811" inside the compose.yaml file to make in valid. <br>
+Prevent: For future implementation we should keep in mind that ports and arg are not interchangeable. <br>
+ 
