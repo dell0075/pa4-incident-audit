@@ -4,7 +4,7 @@ Cause: This happens because the records are added to the list has they go in fro
 Fix: The easiest fix is to wrap the down list of the linkwatch.py file in a sorted function before returning it to the dictionary. <br>
 Prevent: Any and all time we are trying to get devices. Place them in a sorted(...). <br>
 
-##Fault 2: Swapped Arguments 
+## Fault 2: Swapped Arguments 
 Symptom: assert 200.0 == 50.0 and AssertionError: assert {'avg_latency...eed': 11, ...} == {'avg_latency...eed': 11, ...}. <br> 
 Cause: This happens because both arguments in uptime_percent() were swapped. It calculates the record over what is up. <br>
 Fix: Easy fix is to swap the argument over where len(records) was put len(up) and vice versa. <br>
