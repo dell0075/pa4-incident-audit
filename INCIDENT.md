@@ -33,3 +33,9 @@ Symptom: I notice that the CI file was also missing a line from the lecture slid
 Cause: This can happen when we would assume as we are already in a workspace directory, the CI file will directly path to said directory with any additional input. <br>
 Fix: To fix this we just need to add the line "uses: actions/checkout@v5" for it to not test an empty place. <br>
 Prevent: To prevent this the best method would be to create a template that standardize this practice of checking before executing. <br>
+
+## Optional
+
+### R1. Nagois: 
+It seems the problem has been that the Seed service check command was checking for a different kind of seed than thr right. 18 rather than 11. <br>
+How I fix it was easy because from the beginning we were set on Seed 11 so I changed the 18 to 11, so now it will check the right Seed.
